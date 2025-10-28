@@ -56,10 +56,9 @@ After training for 10 epochs, the model achieves high accuracy on both training 
    cd fashion-mnist-classification-tensorflow
 Install dependencies:
 
-bash
+```bash
 pip install tensorflow matplotlib numpy
 Run the notebook:
 
-bash
-Copy code
+```bash
 jupyter notebook Fashion_MNIST_Classification.ipynb
