@@ -5,13 +5,6 @@ It demonstrates the key steps in building, training, evaluating, and visualizing
 
 ---
 
-## Project Information
-**Course:** AI Platform — Assignment 3  
-**Student Name:** Youssef Hesham Jadallah  
-**Student ID:** 2305205  
-
----
-
 ## Overview
 The **Fashion MNIST dataset** is a collection of 70,000 grayscale images of clothing items, each sized 28×28 pixels and categorized into 10 classes (e.g., T-shirt, trousers, shoes, etc.).  
 The model aims to automatically recognize the type of clothing based on the image.
